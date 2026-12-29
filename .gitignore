@@ -1,0 +1,19 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dataset & paper (do not push raw medical images or copyrighted PDFs)
+dataset publish/
+*.pdf
+
+# Trained model weights & checkpoints
+*.pth
+*.pt
+checkpoints_final/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
